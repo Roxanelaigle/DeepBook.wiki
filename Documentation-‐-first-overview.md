@@ -7,14 +7,13 @@ b) or manually add the title of a book
 
 
 ## The title is extracted from the photo
-* Open CV, Yolo, Mistral AI model to convert image to text
-* OCR
+* OCR: Open CV, Yolo, Mistral AI model to convert image to text
 * text is returned as a string and may need to be converted (!)
 
 
 ## Find the book based on the string
 * the string is compared to Google Books Database
-* use CSV database for training
+* use CSV database to understand structure
 * the 'closest neighbor' is found (input string --> call the Google API with a program that compares all Google entries to find closest neighbor
 
 
@@ -27,7 +26,7 @@ b) or manually add the title of a book
 ## User Input II:
 * User chooses filter (length of pages, themes, language)
 * User chooses curiosity 
-* take data from user to filter database and then take a close of far neighbor based on curiosity
+* take data from user to filter database and then take a close of far neighbour based on curiosity
 
 
 ## Final Output
@@ -62,7 +61,7 @@ Google Books API:
 
 Program to find book in Google books library
 * find book based on string
-* use CSV database for training
+* use CSV database to understand the structure
 
 Program to take book + curiosity + filter to give recommendation
 * recommendation + explanation
