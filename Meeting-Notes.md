@@ -18,3 +18,35 @@
   * level 3: different genre, KNN of 5%
   * --> important: potentially add an if function if the first word of the title is the same to avoid choosing the same book which is just a different version (see question in the second bullet point above)
 
+#Day 2 
+
+
+## KNN 
+-> enriching beyond the description: add features in the encoding:
+- Genre
+- Book size
+- Publication period
+
+-> 4 levels of curiosity gauge:
+1/ Same genre, closest neighbor, different author
+2/ Relax genre restriction, closest neighbor, different author
+3/ Force another genre, closest neighbor
+4/ Force another genre, neighbor with 5% distance
+
+## Database:
+
+Check for duplicates on the title / with different ISBNs
+
+## OCR Process:
+i) On a single book:
+Step 1: OpenCV & Tesseract
+Step 2: Test Easy YOLO OCR
+ii) On multiple books:
+Use YOLO to identify the books
+Then call the OCR model
+
+## Frontend:
+
+Photo upload upstream: preprocessing
+Then call the API
+Final render: display the image associated with the recommendation by calling the URL provided by Google Books
