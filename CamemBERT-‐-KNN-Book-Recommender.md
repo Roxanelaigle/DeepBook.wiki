@@ -1,7 +1,7 @@
-📂 **KNN-Camem**BERT  
+📂 **`recommender/`**  
 │  
-├── 📁 **models**  
-│    └── 🧀 `camembert-models`  
+├── 📁 **`models/`**  
+│    └── 🧀 `camembert-models/`  
 │  
 ├── 🟢 `embeddings.py` ➡️ **BERT Embeddings**  
 │  
