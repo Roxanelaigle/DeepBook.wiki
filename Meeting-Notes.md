@@ -18,7 +18,7 @@
   * level 3: different genre, KNN of 5%
   * --> important: potentially add an if function if the first word of the title is the same to avoid choosing the same book which is just a different version (see question in the second bullet point above)
 
-#Day 2 
+# Day 2 
 
 
 ## KNN 
