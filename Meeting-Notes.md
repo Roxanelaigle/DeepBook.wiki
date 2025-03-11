@@ -47,6 +47,7 @@ Then call the OCR model
 
 ## Frontend:
 
-Photo upload upstream: preprocessing
-Then call the API
-Final render: display the image associated with the recommendation by calling the URL provided by Google Books
+step 1 : Photo upload upstream: preprocessing  
+step 2 : confirmation of the books  
+step 3 : call the API   
+step 4 : Final render: display the image associated with the recommendation by calling the URL provided by Google Books   
