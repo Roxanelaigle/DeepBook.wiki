@@ -54,14 +54,14 @@ step 4 : Final render: display the image associated with the recommendation by c
 
 ## End of day notes
 
-# 0. API
+### 0. API
 MVP (35k unique lines)
 To do:
 - to package
 Nice to have:
 - gather more data
 
-# 1A. OCR
+### 1A. OCR
 MVP OK (EasyOCR)
 To do:
 - package
@@ -69,13 +69,13 @@ Nice to have:
 - refine the parameters to get more accurate text readings
 - train the model to decipher what’s title vs. author vs. edition?
 
-# 3. Recherche CSV
+### 3. Recherche CSV
 [[For Wednesday]]
 
-# 4. Recommendation / KNN
+### 4. Recommendation / KNN
 MVP OK
 
-# 5. Front
+### 5. Front
 MVP OK
 Nice to have:
 - separate from our main, and link through an API
