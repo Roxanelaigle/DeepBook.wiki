@@ -51,3 +51,32 @@ step 1 : Photo upload upstream: preprocessing
 step 2 : confirmation of the books  
 step 3 : call the API   
 step 4 : Final render: display the image associated with the recommendation by calling the URL provided by Google Books   
+
+## End of day notes
+
+# 0. API
+MVP (35k unique lines)
+To do:
+- to package
+Nice to have:
+- gather more data
+
+# 1A. OCR
+MVP OK (EasyOCR)
+To do:
+- package
+Nice to have:
+- refine the parameters to get more accurate text readings
+- train the model to decipher what’s title vs. author vs. edition?
+
+# 3. Recherche CSV
+[[For Wednesday]]
+
+# 4. Recommendation / KNN
+MVP OK
+
+# 5. Front
+MVP OK
+Nice to have:
+- separate from our main, and link through an API
+
