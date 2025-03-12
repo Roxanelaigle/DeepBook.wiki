@@ -80,3 +80,12 @@ MVP OK
 Nice to have:  
 - separate from our main, and link through an API  
 
+# Day 3 
+- API call package (Google) -> @Adrien Aixala  
+- Finalization front -> @Niklas Friese & @Roxane LAIGLE  
+    > [@Niklas Friese] : "confirm" block (ISB10) + recommandation + image format changing url
+    > [@Roxane LAIGLE] : photo import / API call
+- Finalization of the KNN package -> [@Frédéric Saudemont] Test cosine similarity
+- Block 1B: TF-IDF: fetch a text from the CSV database & return the nearest neighbor -> Roxane / Adrien / Niklas 
+- P2: Business thinking on the recommendation logic: On what criteria should we recommend a book? -> 
+[@Roxane LAIGLE]
