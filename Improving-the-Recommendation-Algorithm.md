@@ -15,6 +15,8 @@ Refine the recommendation algorithm by aligning it with the most relevant busine
 ### 2. `Published Date` → **Detect preferences for older vs. recent books** (**P1**)  
 - 6837 unique values  
 - Range: **1931 to 2025**  
+Nombre de dates NaT : 14426
+📅 Pourcentage de dates NaT : 44.82% !!!
 - Recommended processing: **binning by key periods**  
 ![image](https://github.com/user-attachments/assets/ab8feaaa-f81e-4d1f-aaff-e1196cf9326f)
 
@@ -32,6 +34,8 @@ Refine the recommendation algorithm by aligning it with the most relevant busine
 - Maximum: **442.04 €**  
 - Median: **10.99 €**  
 - Average: **13.87 €**  
+💰 Nombre de livres sans prix : 19493
+💰 Pourcentage de livres sans prix : 60.56%
 - Books priced at **0 €**: **35** (0.1%)  
 ![image](https://github.com/user-attachments/assets/a75a50de-5afa-4287-9b37-501ab0c28164)
 
