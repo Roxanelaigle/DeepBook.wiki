@@ -92,8 +92,6 @@ Nice to have:
 
 # Day 4
 
-# Project Tasks & Roadmap
-
 ## 📚 Recommendation Algorithm - @frederic
 
 1. **Run initial tests**  
