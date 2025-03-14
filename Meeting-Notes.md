@@ -89,3 +89,53 @@ Nice to have:
 - Block 1B: TF-IDF: fetch a text from the CSV database & return the nearest neighbor -> Roxane / Adrien / Niklas   
 - P2: Business thinking on the recommendation logic: On what criteria should we recommend a book? -> 
 [@Roxane LAIGLE]
+
+# Day 4
+
+# Project Tasks & Roadmap
+
+## 📚 Recommendation Algorithm - @frederic
+
+1. **Run initial tests**  
+   - Test the algorithm on a sample of 20 books.
+
+2. **Refine the recommendation algorithm**  
+   - Use **embeddings** on:
+     - Title  
+     - Description  
+     - Categories  
+   - Apply filters:
+     - Number of pages  
+     - Other filters (once the database is enriched)
+
+3. **Compare algorithms**  
+   - Cosine Similarity  
+   - KNN  
+
+4. **Expand recommendations**  
+   - Display 3 recommendations instead of just 1.
+
+
+## 🖥️ Frontend & API - @roxane
+
+- Add sliders on the frontend for:
+  - **Curiosity level** → *"I’m more or less curious"*  
+  - **Reading frequency** → *"I’m more or less a heavy reader"*  
+  - Additional filters (once the database is enriched)
+
+- Run the API locally.
+
+
+## 🗂️ Enrich the Database - @niklas (backup: @adrien)
+
+- Add new features:
+  - Literary movements  
+  - Customer reviews & ratings  
+
+- Data sources to explore:
+  - [Open Library API](https://openlibrary.org/developers/api)  
+  - [Goodreads](https://www.goodreads.com/api)  
+  - Kaggle datasets (e.g., Amazon reviews)
+
+## 🏷️ YOLO & OCR - @adrien
+
